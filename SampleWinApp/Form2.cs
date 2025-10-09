@@ -23,9 +23,16 @@ namespace SampleWinApp
 
         private void button1_Click(object sender, EventArgs e)
         {
-            var fname = _repo.GetCustomerName(Guid.Parse("b4865770-32fc-4f06-954e-14861adc9b80"));
+            //var fname = _repo.GetCustomerName(Guid.Parse("b4865770-32fc-4f06-954e-14861adc9b80"));
 
-            MessageBox.Show(fname);
+            //MessageBox.Show(fname);
+
+
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
